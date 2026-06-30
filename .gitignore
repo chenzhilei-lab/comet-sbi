@@ -1,0 +1,11 @@
+*.pdf
+*.zip
+*.log
+*.aux
+*.out
+*.pyc
+__pycache__/
+.DS_Store
+roman_yield_predictions.pdf
+plato_yield.pdf
+create_repo.py
